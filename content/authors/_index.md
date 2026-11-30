@@ -1,9 +1,10 @@
 ---
-# To publish author profile pages, remove all the `_build` and `cascade` settings below.
-_build:
+title: Authors
+build:
   render: never
+  list: never
 cascade:
-  _build:
+  build:
     render: never
-    list: always
+    list: never
 ---

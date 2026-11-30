@@ -1,0 +1,229 @@
+[
+  {
+    "title": "Handwriting extraction and analysis of signature lists in swiss popular initiatives",
+    "citation": "Marco Peer, Thomas Gorges, Mathias Seuret, Vincent Christlein, and Andreas Fischer, “Handwriting extraction and analysis of signature lists in swiss popular initiatives”, in accepted for presentation at ICCST 2026, Gran Canaria, Spain. Oct. 2026.",
+    "year": 2026,
+    "url": "",
+    "pdf": "https://arxiv.org/pdf/2606.05018",
+    "image": "/images/publications/paper-0.webp",
+    "image_alt": "Figure 1: handwriting extraction and analysis pipeline",
+    "image_page": 2
+  },
+  {
+    "title": "Generating synthetic data with diffusion models for writer identification",
+    "citation": "Hamza Yazbeck, Marco Peer, and Andreas Fischer, “Generating synthetic data with diffusion models for writer identification”, in presented at SSPR Workshop, Bern, Switzerland. Aug. 2026.",
+    "year": 2026,
+    "url": "",
+    "pdf": "/papers/diffusion-writer-identification-2026.pdf",
+    "image": "/images/publications/paper-1.webp",
+    "image_alt": "Figure 1: diffusion-based handwriting generation and writer identification training",
+    "image_page": 2
+  },
+  {
+    "title": "Graph-based aggregation for writer identification and retrieval",
+    "citation": "Oliver Pilizar, Marco Peer, and Florian Kleber, “Graph-based aggregation for writer identification and retrieval”, in Document Analysis Systems. Aug. 2026, pp. 129–145.",
+    "year": 2026,
+    "url": "",
+    "publisher": "https://doi.org/10.1007/978-3-032-36207-0_8",
+    "pdf": "/papers/graph-aggregation-writer-retrieval-2026.pdf",
+    "image": "/images/publications/paper-2.webp",
+    "image_alt": "Figure 1: preprocessing pipeline and patch coverage",
+    "image_page": 5
+  },
+  {
+    "title": "Bullingerdb: A dataset for handwritten text recognition and writer retrieval",
+    "citation": "Marco Peer, Anna Scius-Bertrand, Patricia Scheurer, and Andreas Fischer, “Bullingerdb: A dataset for handwritten text recognition and writer retrieval”, in Document Analysis and Recognition – ICDAR 2026, Aug. 2026, pp. 555–571.",
+    "year": 2026,
+    "url": "",
+    "pdf": "https://arxiv.org/pdf/2605.30235",
+    "image": "/images/publications/paper-3.webp",
+    "image_alt": "Figure 1: BullingerDB writer embeddings and an example manuscript page",
+    "image_page": 2
+  },
+  {
+    "title": "Comparison of real-time multi-object tracking with limited hardware resources",
+    "citation": "Costin Bernhart, Julian Strohmayer, Martin Kampel, Marco Peer, and Florian Kleber, “Comparison of real-time multi-object tracking with limited hardware resources”, in Pattern Recognition. Springer Nature Switzerland, Aug. 2026, pp. 568–582.",
+    "year": 2026,
+    "url": "",
+    "publisher": "https://doi.org/10.1007/978-3-032-31654-7_38",
+    "pdf": "/papers/real-time-object-tracking-2026.pdf",
+    "image": "/images/publications/paper-4.webp",
+    "image_alt": "Figure 1: YOLOv1210 architecture for real-time object tracking",
+    "image_page": 5
+  },
+  {
+    "title": "ClapperText: A Benchmark for Text Recognition in Low-Resource Archival Documents",
+    "citation": "Tingyu Lin, Marco Peer, Florian Kleber, and Robert Sablatnig, “ClapperText: A Benchmark for Text Recognition in Low-Resource Archival Documents”, in Document Analysis and Recognition – ICDAR 2025 Workshops, 2026, pp. 329–346.",
+    "year": 2026,
+    "url": "",
+    "pdf": "https://arxiv.org/pdf/2510.15557",
+    "image": "/images/publications/paper-5.webp",
+    "image_alt": "Figure 1: examples from the ClapperText dataset",
+    "image_page": 2
+  },
+  {
+    "title": "CTC Transcription Alignment of the Bullinger Letters: Automatic Improvement of Annotation Quality",
+    "citation": "Marco Peer, Anna Scius-Bertrand, and Andreas Fischer, “CTC Transcription Alignment of the Bullinger Letters: Automatic Improvement of Annotation Quality”, in 2nd International Workshop on Computer Vision Systems for Document Analysis and Recognition (VisionDocs) - ICCV 2025 Workshops, Oct. 2025, pp. 1–10.",
+    "year": 2025,
+    "url": "",
+    "pdf": "https://openaccess.thecvf.com/content/ICCV2025W/VisionDocs/papers/Peer_CTC_Transcription_Alignment_of_the_Bullinger_Letters_Automatic_Improvement_of_ICCVW_2025_paper.pdf",
+    "image": "/images/publications/paper-6.webp",
+    "image_alt": "Figure 1: annotation errors and CTC alignment workflow",
+    "image_page": 1
+  },
+  {
+    "title": "Towards the Influence of Text Quantity on Writer Retrieval",
+    "citation": "Marco Peer, Robert Sablatnig, and Florian Kleber, “Towards the Influence of Text Quantity on Writer Retrieval”, in Document Analysis and Recognition – ICDAR 2025, Sep. 2025, pp. 129–145.",
+    "year": 2025,
+    "url": "",
+    "pdf": "https://arxiv.org/pdf/2506.07566",
+    "image": "/images/publications/paper-7.webp",
+    "image_alt": "Figure 1: writer retrieval using a query and ranked documents",
+    "image_page": 2
+  },
+  {
+    "title": "Few-Shot Segmentation of Historical Maps via Linear Probing of Vision Foundation Models",
+    "citation": "Rafael Sterzinger, Marco Peer, and Robert Sablatnig, “Few-Shot Segmentation of Historical Maps via Linear Probing of Vision Foundation Models”, in Document Analysis and Recognition – ICDAR 2025, Sep. 2025, pp. 425–442.",
+    "year": 2025,
+    "url": "",
+    "pdf": "https://arxiv.org/pdf/2506.21826",
+    "image": "/images/publications/paper-8.webp",
+    "image_alt": "Figure 1: historical city maps from around the world, © Petitpierre et al.",
+    "image_page": 2
+  },
+  {
+    "title": "Assessing the Impact of Binarization for Writer Identification in Greek Papyrus",
+    "citation": "Dominic Akt, Marco Peer, and Florian Kleber, “Assessing the Impact of Binarization for Writer Identification in Greek Papyrus”, in accepted for publication at AIRoV – The Austrian Symposium on AI and Vision, Jul. 2025.",
+    "year": 2025,
+    "url": "",
+    "pdf": "https://arxiv.org/pdf/2506.15852",
+    "image": "/images/publications/paper-9.webp",
+    "image_alt": "Figure 1: two-step papyrus augmentation process",
+    "image_page": 3
+  },
+  {
+    "title": "Writer Retrieval for Historical Documents",
+    "citation": "Marco Peer, “Writer Retrieval for Historical Documents”, Ph.D. dissertation, TU Wien, Jan. 2025.",
+    "year": 2025,
+    "url": "https://repositum.tuwien.at/handle/20.500.12708/214211",
+    "pdf": "https://repositum.tuwien.at/bitstream/20.500.12708/214211/1/Peer%20Marco%20-%202025%20-%20Writer%20Retrieval%20for%20Historical%20Documents.pdf",
+    "image": "/images/publications/thesis-figure-1-1.webp",
+    "image_alt": "Figure 1.1: writer retrieval and writer identification, comparing ranked documents with writer classification",
+    "image_page": 17
+  },
+  {
+    "title": "KaiRacters: Character-Level-Based Writer Retrieval for Greek Papyri",
+    "citation": "Marco Peer, Robert Sablatnig, Olga Serbaeva, and Isabelle Marthot-Santaniello, “KaiRacters: Character-Level-Based Writer Retrieval for Greek Papyri”, in Pattern Recognition - ICPR 2024, Kolkata, India, Dec. 2024, pp. 73–88.",
+    "year": 2024,
+    "url": "/publication/kairacters/",
+    "pdf": "https://arxiv.org/pdf/2407.07536",
+    "image": "/images/publications/paper-11.webp",
+    "image_alt": "Figure 1: character-based writer retrieval overview",
+    "image_page": 2
+  },
+  {
+    "title": "Advancing Handwritten Text Detection by Synthetic Text",
+    "citation": "Markus Muth, Marco Peer, Florian Kleber, and Robert Sablatnig, “Advancing Handwritten Text Detection by Synthetic Text”, in Pattern Recognition - ICPR 2024, Kolkata, India, Dec. 2024, pp. 122–136.",
+    "year": 2024,
+    "url": "/publication/muth-icpr/",
+    "publisher": "https://doi.org/10.1007/978-3-031-78495-8_8",
+    "pdf": "/papers/synthetic-text-detection-2024.pdf",
+    "image": "/images/publications/paper-12.webp",
+    "image_alt": "Figure 1: synthetic handwriting generation and text detection",
+    "image_page": 2
+  },
+  {
+    "title": "SAGHOG: Self-Supervised Autoencoder for Generating HOG Features for Writer Retrieval",
+    "citation": "Marco Peer, Florian Kleber, and Robert Sablatnig, “SAGHOG: Self-Supervised Autoencoder for Generating HOG Features for Writer Retrieval”, in Document Analysis and Recognition - ICDAR 2024, Athens, Greece, Sep. 2024, pp. 121–138.",
+    "year": 2024,
+    "url": "/publication/peer-saghog-2024/",
+    "pdf": "https://arxiv.org/pdf/2404.17221",
+    "image": "/images/publications/paper-13.webp",
+    "image_alt": "Figure 1: SAGHOG pretraining and finetuning workflow",
+    "image_page": 2
+  },
+  {
+    "title": "Maximizing Data Efficiency of HTR Models by Synthetic Text",
+    "citation": "Markus Muth, Marco Peer, Florian Kleber, and Robert Sablatnig, “Maximizing Data Efficiency of HTR Models by Synthetic Text”, in Document Analysis Systems - 16th IAPR International Workshop, DAS 2024, Athens, Greece, Aug. 2024, pp. 295–311.",
+    "year": 2024,
+    "url": "/publication/muth-das/",
+    "publisher": "https://doi.org/10.1007/978-3-031-70442-0_18",
+    "pdf": "/papers/synthetic-text-htr-2024.pdf",
+    "image": "/images/publications/paper-14.webp",
+    "image_alt": "Figure 1: synthetic text generation and handwriting recognition",
+    "image_page": 2
+  },
+  {
+    "title": "Transparency Techniques for Neural Networks trained on Writer Identification and Writer Verification",
+    "citation": "Viktoria Pundy, Marco Peer, and Florian Kleber, “Transparency Techniques for Neural Networks trained on Writer Identification and Writer Verification”, in accepted for publication at AIRoV – The First Austrian Symposium on AI, Robotics, and Vision, Mar. 2024.",
+    "year": 2024,
+    "url": "/publication/airov/",
+    "pdf": "https://arxiv.org/pdf/2506.16331",
+    "image": "/images/publications/paper-15.webp",
+    "image_alt": "Figure 1: saliency maps and deletion/insertion scores for handwriting",
+    "image_page": 4
+  },
+  {
+    "title": "Towards Writer Retrieval for Historical Datasets",
+    "citation": "Marco Peer, Florian Kleber, and Robert Sablatnig, “Towards Writer Retrieval for Historical Datasets”, in Document Analysis and Recognition - ICDAR 2023 - 17th International Conference, San Jose, CA, USA, Aug. 2023, pp. 411–427.",
+    "year": 2023,
+    "url": "/publication/peer-towards-2023/",
+    "pdf": "https://arxiv.org/pdf/2305.05358",
+    "image": "/images/publications/paper-16.webp",
+    "image_alt": "Figure 1: patch extraction, NetRVLAD encoding, and graph reranking",
+    "image_page": 2
+  },
+  {
+    "title": "Feature Mixing for Writer Retrieval and Identification on Papyri Fragments",
+    "citation": "Marco Peer and Robert Sablatnig, “Feature Mixing for Writer Retrieval and Identification on Papyri Fragments”, in Proceedings of the 7th International Workshop on Historical Document Imaging and Processing - HIP@ICDAR 2023, San Jose, CA, USA, Aug. 2023, pp. 31–36.",
+    "year": 2023,
+    "url": "/publication/peer-feature-2023/",
+    "pdf": "https://arxiv.org/pdf/2306.12939",
+    "image": "/images/publications/paper-17.webp",
+    "image_alt": "Figure 1: feature mixing architecture for papyrus writer retrieval",
+    "image_page": 1
+  },
+  {
+    "title": "Generating deliverable DICOM RT treatment plans for prostate VMAT by predicting MLC motion sequences with an encoder-decoder network",
+    "citation": "Gerd Heilemann, Lukas Zimmermann, Raphael Schotola, Wolfgang Lechner, Marco Peer, Joachim Widder, Gregor Goldner, Dietmar Georg, and Peter Kuess, “Generating deliverable DICOM RT treatment plans for prostate VMAT by predicting MLC motion sequences with an encoder-decoder network”, Medical Physics, vol. 50, no. 8, pp. 5088–5094, Jun. 2023.",
+    "year": 2023,
+    "url": "/publication/heilemann-2023/",
+    "publisher": "https://doi.org/10.1002/mp.16545",
+    "pdf": "/papers/medical-physics-2023.pdf",
+    "image": "/images/publications/medical-physics-figure-1.webp",
+    "image_alt": "Figure 1: encoder-decoder network for predicting leaf positions, jaw positions, and monitor units to generate DICOM RT treatment plans.",
+    "image_page": 3
+  },
+  {
+    "title": "Self-supervised Vision Transformers with Data Augmentation Strategies Using Morphological Operations for Writer Retrieval",
+    "citation": "Marco Peer, Florian Kleber, and Robert Sablatnig, “Self-supervised Vision Transformers with Data Augmentation Strategies Using Morphological Operations for Writer Retrieval”, in Frontiers in Handwriting Recognition - 18th International Conference, ICFHR 2022, Hyderabad, India, Dec. 2022, pp. 122–136.",
+    "year": 2022,
+    "url": "/publication/peer-self-supervised-2022/",
+    "publisher": "https://doi.org/10.1007/978-3-031-21648-0_9",
+    "pdf": "/papers/self-supervised-vision-transformers-2022.pdf",
+    "image": "/images/publications/paper-19.webp",
+    "image_alt": "Figure 1: student–teacher self-supervised writer retrieval",
+    "image_page": 3
+  },
+  {
+    "title": "Writer Retrieval using Compact Convolutional Transformers and NetMVLAD",
+    "citation": "Marco Peer, Florian Kleber, and Robert Sablatnig, “Writer Retrieval using Compact Convolutional Transformers and NetMVLAD”, in 26th International Conference on Pattern Recognition, ICPR 2022, Montreal, QC, Canada, Aug. 2022, pp. 1571–1578.",
+    "year": 2022,
+    "url": "/publication/peer-writer-2022/",
+    "publisher": "https://doi.org/10.1109/ICPR56361.2022.9956155",
+    "pdf": "/papers/compact-transformers-netmvlad-2022.pdf",
+    "image": "/images/publications/paper-20.webp",
+    "image_alt": "Figure 1: training and inference for writer retrieval with CCT and NetMVLAD",
+    "image_page": 1
+  },
+  {
+    "title": "Image Synthesis in SO(3) by Learning Equivariant Feature Spaces",
+    "citation": "Marco Peer, Stefan Thalhammer, and Markus Vincze, “Image Synthesis in SO(3) by Learning Equivariant Feature Spaces”, in Proceedings of the Joint Austrian Computer Vision and Robotics Workshop 2020 - OAGM 2020, Sep. 2020.",
+    "year": 2020,
+    "url": "/publication/oagm/",
+    "pdf": "https://openlib.tugraz.at/download.php?id=5f6b1ed62d9d7&location=browse",
+    "image": "/images/publications/paper-21.webp",
+    "image_alt": "Figure 1: synthesizing object views from relative 3D rotations",
+    "image_page": 1
+  }
+]

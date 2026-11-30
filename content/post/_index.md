@@ -1,4 +1,10 @@
 ---
-title: Blog
-view: article-grid
+title: Post
+build:
+  render: never
+  list: never
+cascade:
+  build:
+    render: never
+    list: never
 ---

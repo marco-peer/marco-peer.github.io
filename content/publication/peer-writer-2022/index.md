@@ -1,7 +1,7 @@
 ---
 title: Writer Retrieval using Compact Convolutional Transformers and NetMVLAD
 date: '2022-08-01'
-draft: true
+draft: false
 publishDate: '2025-03-29T16:28:39.523353Z'
 authors:
 - Marco Peer

@@ -1,0 +1,22 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ $year := 0 }}
+{{ range .Site.Data.publications }}
+  {{ if ne $year .year }}<h2>{{ .year }}</h2>{{ $year = .year }}{{ end }}
+  <article class="publication">
+    {{ if .image }}
+    <a class="publication-visual" href="{{ .pdf }}#page={{ .image_page }}" aria-label="View figure in PDF: {{ .title }}">
+      <img src="{{ .image | relURL }}" alt="{{ .image_alt }}" loading="lazy" decoding="async">
+    </a>
+    {{ end }}
+    <div class="publication-content">
+      <h3>{{ .title }}</h3>
+      <p>{{ .citation }}</p>
+      <div class="publication-links">
+        {{ with .pdf }}<a href="{{ . }}">PDF</a>{{ end }}
+      </div>
+    </div>
+  </article>
+{{ end }}
+{{ end }}

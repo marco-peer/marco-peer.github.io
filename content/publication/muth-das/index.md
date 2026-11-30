@@ -1,7 +1,7 @@
 ---
 title: Maximizing Data Efficiency of HTR Models by Synthetic Text
 date: '2024-08-01'
-draft: true
+draft: false
 publishDate: '2025-03-29T16:28:41.363478Z'
 authors:
 - Markus Muth

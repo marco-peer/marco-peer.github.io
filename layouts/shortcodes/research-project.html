@@ -1,0 +1,10 @@
+<article class="publication research-project">
+  <a class="publication-visual" href="{{ .Get "visual_link" }}" aria-label="{{ .Get "alt" }}">
+    <img src="{{ .Get "image" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async">
+  </a>
+  <div class="publication-content">
+    <h3><a href="{{ .Get "url" }}">{{ .Get "title" }}</a></h3>
+    <p><strong>{{ .Get "dates" }}</strong><br>{{ .Inner | markdownify }}</p>
+    {{ with .Get "pdf" }}<div class="publication-links"><a href="{{ . | relURL }}">PDF</a></div>{{ end }}
+  </div>
+</article>

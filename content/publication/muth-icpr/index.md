@@ -1,7 +1,7 @@
 ---
 title: Advancing Handwritten Text Detection by Synthetic Text
 date: '2024-12-01'
-draft: true
+draft: false
 publishDate: '2025-03-29T16:28:41.717621Z'
 authors:
 - Markus Muth

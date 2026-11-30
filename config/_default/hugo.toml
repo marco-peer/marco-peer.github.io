@@ -1,0 +1,43 @@
+baseURL = "https://marco-peer.github.io/"
+title = "Marco Peer"
+languageCode = "en"
+theme = "barks"
+ignoreFiles = ["/content/post/", "/content/event/", "/content/authors/"]
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+[markup.goldmark.renderer]
+  unsafe = true
+[params]
+  mainSections = []
+[params.head]
+  author = "Marco Peer"
+  description = "Marco Peer is a Senior Researcher at the University of Fribourg working on document analysis, writer retrieval, and historical documents."
+  custom_css = "/css/custom.css"
+[params.typography]
+  title_font = "Source Sans 3"
+  body_font = "Source Serif 4"
+[params.colors]
+  theme_color = "#171d21"
+  background_color = "#171d21"
+  text_color = "#e8e5df"
+  link_color = "#8acfc2"
+[[menus.main]]
+  name = "About"
+  url = "/"
+  weight = 1
+[[menus.main]]
+  name = "Publications"
+  url = "/publication/"
+  weight = 2
+[[menus.main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 3
+[[menus.main]]
+  name = "Experience"
+  url = "/experience/"
+  weight = 4
+[[menus.main]]
+  name = "Misc"
+  url = "/teaching/"
+  weight = 5

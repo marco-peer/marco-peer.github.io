@@ -1,7 +1,7 @@
 ---
 title: Image Synthesis in SO(3) by Learning Equivariant Feature Spaces
 date: '2020-09-01'
-draft: true
+draft: false
 publishDate: '2025-03-29T16:28:42.286473Z'
 authors:
 - Marco Peer

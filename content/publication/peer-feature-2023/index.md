@@ -1,7 +1,7 @@
 ---
 title: Feature Mixing for Writer Retrieval and Identification on Papyri Fragments
 date: '2023-08-01'
-draft: true
+draft: false
 publishDate: '2025-03-29T16:28:40.438255Z'
 authors:
 - Marco Peer

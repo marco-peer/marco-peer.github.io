@@ -1,0 +1,8 @@
+<li class="timeline-entry">
+  <div class="timeline-date">{{ .Get "dates" }}</div>
+  <div class="timeline-content">
+    <h3>{{ .Get "title" }}</h3>
+    {{ with .Get "detail" }}<p class="timeline-detail">{{ . }}</p>{{ end }}
+    {{ with .Inner }}{{ . | markdownify }}{{ end }}
+  </div>
+</li>

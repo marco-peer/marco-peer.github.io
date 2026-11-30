@@ -6,7 +6,7 @@ publishDate: '2025-03-29T16:28:40.731002Z'
 authors:
 - Marco Peer
 - Robert Sablatnig
-- Olga Serbaeeva
+- Olga Serbaeva
 - Isabelle Marthot-Santaniello
 publication_types:
 - '1'

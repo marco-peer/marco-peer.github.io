@@ -1,12 +1,4 @@
 ---
 title: Publications
-cms_exclude: true
-
-# View.
-view: citation
-
-# Optional header image (relative to `static/media/` folder).
-banner:
-  caption: ''
-  image: ''
 ---
+Below you can find my publications. I try to make all of them open access. Code is usually published via GitHub for my first author papers.

@@ -1,0 +1,5 @@
+<article class="course-card">
+  <div class="course-heading"><h3>{{ .Get "title" }}</h3><span class="course-code">{{ .Get "code" }}</span></div>
+  <p class="course-meta">{{ .Get "term" }} <span aria-hidden="true">·</span> {{ .Get "level" }} <span aria-hidden="true">·</span> {{ .Get "students" }} students</p>
+  <div class="course-topics">{{ .Inner | markdownify }}</div>
+</article>
