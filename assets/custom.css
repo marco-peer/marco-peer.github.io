@@ -23,3 +23,8 @@ body{font-family:"Source Serif 4",Georgia,serif;font-size:1.125rem;line-height:1
 .service-list ul{display:block;margin:12px 0 30px}.service-list li{padding:15px 0;border:0;border-bottom:1px solid var(--border);border-radius:0;background:transparent;line-height:1.6}.service-list strong{display:inline;font-size:1rem;margin:0;color:var(--accent)}.service-list li p{margin:0}
 
 header .title,h1,h2,h3,h4{color:var(--text)}a,main a,footer a{color:var(--accent)}a:hover,main a:hover,footer a:hover{color:var(--accent-hover)}nav a::after{background:var(--accent)}.button,.button:hover{color:var(--background)}.skip-link{background:var(--surface);color:var(--accent)}.timeline-content::before,.timeline-entry::before{background:var(--accent)}.service-list strong{color:var(--text)}::selection{background:#345b58;color:#fff}.publication-visual{border-color:#52616b} @media print{:root{color-scheme:light;--background:#fff;--surface:#f3f4f5;--text:#20282c;--muted:#49575e;--accent:#245c79;--accent-hover:#183c52;--border:#dce3e7}}
+
+/* Keep institutional emblems modest and clear on the dark background. */
+.project-emblem .publication-visual{background:transparent;border:0;padding:12px}.project-emblem .publication-visual img{width:76px;max-height:96px}
+
+.project-description p + p{margin-top:.85em}

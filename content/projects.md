@@ -13,21 +13,25 @@ An IT-based solution for searching similar handwriting, supporting handwriting e
 
 ## Commissioned projects
 
-### [Bullinger Digital 2.0](https://www.cl.uzh.ch/de/research-groups/texttechnologies/research/digital-humanities/bullinger.html)
-**2026**\
-Processing of the full Bullinger correspondence corpus, comprising approximately 12,000 letters and over 31,000 scanned pages, using semi-automated transcription workflows. My work involved refining existing transcriptions with an alignment algorithm and generating new transcriptions with state-of-the-art handwritten text recognition models. The resulting benchmark dataset, [BullingerDB](https://zenodo.org/records/19728926), contains 20,898 manuscript page images and 499,222 text lines and was introduced at ICDAR 2026. [Paper (PDF)](https://arxiv.org/pdf/2605.30235).
+{{< research-project title="Bullinger Digital 2.0" url="https://www.cl.uzh.ch/de/research-groups/texttechnologies/research/digital-humanities/bullinger.html" dates="2025" image="/images/projects/bullinger-digital.png" visual_link="https://www.cl.uzh.ch/de/research-groups/texttechnologies/research/digital-humanities/bullinger.html" alt="Bullinger Digital project logo with Heinrich Bullinger’s portrait and handwriting" >}}
+Processing of the full Bullinger correspondence corpus, comprising approximately 12,000 letters and over 31,000 scanned pages, using semi-automated transcription workflows. My work involved refining existing transcriptions with an alignment algorithm and generating new transcriptions with state-of-the-art handwritten text recognition models.
 
-### [Integrity of Swiss Popular Initiatives](https://www.bk.admin.ch/de/integritaet)
-**November 2025–March 2026; June–September 2026**\
-Collaboration with the Swiss Federal Chancellery, evaluating handwriting similarity methods to help prevent fraud in Swiss popular initiatives. We investigated state-of-the-art methods for writer retrieval and handwriting similarity on Swiss popular initiatives and proposed a line segmentation algorithm to first extract the handwriting. We also evaluated handwritten text recognition systems and open-weight vision-language models for potential future use in the automated analysis of popular initiatives.
+The resulting benchmark dataset, [BullingerDB](https://zenodo.org/records/19728926), contains 20,898 manuscript page images and 499,222 text lines and was introduced at ICDAR 2026. [Paper (PDF)](https://arxiv.org/pdf/2605.30235).
+{{< /research-project >}}
 
-### [Writer Retrieval on the Vernier Election Ballots](https://www.ge.ch/document/election-du-conseil-municipal-vernier-du-30-novembre-2025-rapport-expertise)
-**December 2025**\
+{{< research-project title="Integrity of Swiss Popular Initiatives" url="https://www.bk.admin.ch/de/integritaet" dates="November 2025–March 2026; June–September 2026" image="/images/projects/switzerland.svg" visual_link="https://www.bk.admin.ch/de/integritaet" alt="Swiss coat of arms" emblem="true" >}}
+Collaboration with the Swiss Federal Chancellery, evaluating handwriting similarity methods to help prevent fraud in Swiss popular initiatives. We investigated state-of-the-art methods for writer retrieval and handwriting similarity on Swiss popular initiatives and proposed a line segmentation algorithm to first extract the handwriting.
+
+We also evaluated handwritten text recognition systems and open-weight vision-language models for potential future use in the automated analysis of popular initiatives.
+{{< /research-project >}}
+
+{{< research-project title="Writer Retrieval on the Vernier Election Ballots" url="https://www.ge.ch/document/election-du-conseil-municipal-vernier-du-30-novembre-2025-rapport-expertise" dates="December 2025" image="/images/projects/geneva.svg" visual_link="https://www.ge.ch/document/election-du-conseil-municipal-vernier-du-30-novembre-2025-rapport-expertise" alt="Coat of arms of Geneva" emblem="true" >}}
 Analysis of ballots from the Vernier City Council election. The election was validated based on this work, and the report is publicly available.
+{{< /research-project >}}
 
-### [DigNOE · Digitising museum collections](https://door.donau-uni.ac.at/api/object/o:5551/get)
-**2023–2024**\
-Digitisation of the collections of Lower Austria (Landessammlungen Niederösterreich). Development of an image retrieval system for photograph collections and a metadata search system using named entity recognition.
+{{< research-project title="DigNOE · Pixelmatch" url="https://door.donau-uni.ac.at/api/object/o:5551/get" dates="2023–2024" image="/images/projects/pixelmatch.webp" visual_link="https://door.donau-uni.ac.at/api/object/o:5551/get#page=2" alt="Pixelmatch image retrieval examples: query photographs and similar images from the collections of Lower Austria. Photos: Landessammlungen NÖ." pdf="https://door.donau-uni.ac.at/api/object/o:5551/get" >}}
+*KI-unterstützte Digitalisierung der Fotosammlungen Machura/Meisinger und Mejchar.* Digitisation of the collections of Lower Austria (Landessammlungen Niederösterreich). Development of an image retrieval system for photograph collections and a metadata search system using named entity recognition. Image credit: Landessammlungen NÖ.
+{{< /research-project >}}
 
 ## Grant writing
 
