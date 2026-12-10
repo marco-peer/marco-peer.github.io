@@ -13,6 +13,10 @@ An IT-based solution for searching similar handwriting, supporting handwriting e
 
 ## Commissioned projects
 
+### [Bullinger Digital 2.0](https://www.cl.uzh.ch/de/research-groups/texttechnologies/research/digital-humanities/bullinger.html)
+**2026**\
+Processing of the full Bullinger correspondence corpus, comprising approximately 12,000 letters and over 31,000 scanned pages, using semi-automated transcription workflows. My work involved refining existing transcriptions with an alignment algorithm and generating new transcriptions with state-of-the-art handwritten text recognition models. The resulting benchmark dataset, [BullingerDB](https://zenodo.org/records/19728926), contains 20,898 manuscript page images and 499,222 text lines and was introduced at ICDAR 2026. [Paper (PDF)](https://arxiv.org/pdf/2605.30235).
+
 ### [Integrity of Swiss Popular Initiatives](https://www.bk.admin.ch/de/integritaet)
 **November 2025–March 2026; June–September 2026**\
 Collaboration with the Swiss Federal Chancellery, evaluating handwriting similarity methods to help prevent fraud in Swiss popular initiatives. We investigated state-of-the-art methods for writer retrieval and handwriting similarity on Swiss popular initiatives and proposed a line segmentation algorithm to first extract the handwriting. We also evaluated handwritten text recognition systems and open-weight vision-language models for potential future use in the automated analysis of popular initiatives.
